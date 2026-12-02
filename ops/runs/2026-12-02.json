@@ -1,0 +1,30 @@
+{
+  "run_key": "XM-NEWS-2026-12-02",
+  "target_date": "2026-12-02",
+  "as_of": null,
+  "stage": "RESEARCH",
+  "stage_status": {
+    "INIT": "partial",
+    "RESEARCH": "partial",
+    "EVIDENCE_VERIFIED": "pending",
+    "CONTENT_BUILT": "not_run",
+    "HTML_BUILT": "not_run",
+    "TEST_PASSED": "not_run",
+    "COMMITTED": "not_run",
+    "DEPLOYED": "not_run",
+    "EMAIL_SENT": "not_run"
+  },
+  "artifact_paths": [],
+  "base_sha": "d0b7911b9fe69097391b088d0b7187d69a62a46d",
+  "historical_recovery": {
+    "date": "2026-11-24",
+    "pr": 2,
+    "ci_run": 45544502600,
+    "merged": true,
+    "pages": "unverified"
+  },
+  "attempts": 1,
+  "last_error": "Local git DNS resolution failed; Pages public web access unavailable; current evidence and QA incomplete.",
+  "next_action": "Complete source ledger, dated bundle and PR CI; verify historical Pages and Sent before delivery.",
+  "updated_at": "2026-12-02T21:02:05+08:00"
+}
